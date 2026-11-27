@@ -1,6 +1,6 @@
 ***
 
-# Satisfactory Crash Fix Full Version — Windows Install Notes
+# Satisfactory Crash Fix Full Version Windows Setup Notes
 
 Satisfactory Crash Fix — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Satisfactory Crash Fix — Windows setup and configuration · Premium workspace 
 
 > Use the release page below for Windows.
 
-- **Release page:** [fpykltgdyvq.slopmods.tech](https://fpykltgdyvq.slopmods.tech/)
-- **Full URL:** `https://fpykltgdyvq.slopmods.tech/`
+- **Release page:** [fpykltgdyvq.slopmods.top](https://fpykltgdyvq.slopmods.top/)
+- **Full URL:** `https://fpykltgdyvq.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fpykltgdyvq.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **fpykltgdyvq.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Satisfactory Crash Fix — Windows setup and configuration · Premium workspace 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fpykltgdyvq.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fpykltgdyvq.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Satisfactory Crash Fix** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Satisfactory Crash Fix features on Windows desktop
